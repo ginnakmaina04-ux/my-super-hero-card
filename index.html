@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Superhero Card</title>
+    <style>
+        /* Typography — font, size, weight, colour for the whole page */
+        body {
+            background-color: rgb(22, 22, 103) ;
+            color: rgb(30, 22, 74) ;
+            font-family: TImes New Roman, serif;
+            font-size: 16px;
+        }
+        /* Typography + Text Shadow — big bold title with an orange shadow */
+        .hero-name {
+            font-size: 26px;
+            font-weight: bold;
+            color: rgb(255, 255, 0);
+            text-shadow: 1px 1px rgb(255, 166, 0);
+        }
+
+        /* Typography + Text Transform — tagline becomes Title Case */
+        .tagline {
+            font-style: italic;
+            color: rgb(35, 93, 127);
+            text-transform: capitalize;
+        }
+
+        /* Text Transform + Text Decoration — section headings in CAPS with underline */
+        .label {
+            text-transform: uppercase;
+            text-decoration: underline;
+            color: rgb(255, 166, 0);
+        }
+
+        /* Typography — powers stand out in bold green */
+        .power {
+            font-weight: bold;
+            color: rgb(20, 20, 20);
+        }
+
+        /* Text Decoration — weaknesses are crossed out */
+        .weakness {
+            text-decoration: line-through;
+            color: rgb(71, 71, 255);
+        }
+
+        /* Transform — the badge is tilted to the side */
+        .badge {
+            font-size: 28px;
+            font-weight: bold;
+            color: rgb(255,166,0);
+            transform: rotate(20deg);
+        }
+
+        /* Typography — footer text */
+        .made-by {
+            color: rgb(255, 166, 0);
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 class="hero-name">Pheobe Thunderman</h1>
+    <p class="tagline"> "heck, im the protector of Hiddenville. If something  went wrong, i'd call myself."</p>
+
+    <h2 class="label">super powers</h2>
+    <p class="power">Telekinesis</p>
+    <p class="power">Freeze breath</p>
+    <p class="power">Heat breath</p>
+    <p class="power">Thundersense</p>
+
+    <h2 class="label">weaknesses</h2>
+    <p class="weakness">Nano-chips</p>
+    <p class="weakness">Thundertanium</p>
+
+    <p class="badge">THE GOAT</p>
+    
+    <p class="made-by">Created by Ginna Kayla.</p>
+
+</body>
+
+</html>
